@@ -9,3 +9,27 @@ absolute import by default
 **Deploy with vercel**
 
 npx vercel and in question located is trickly so say ./
+
+**prisma can relate to sqlite**
+yarn add prisma
+
+prisma init --datasource-provider sqlite
+
+model Snippet{
+id Int @id @default(autoincrement())
+title String
+code String
+}
+npx prisma migrate dev for connection to db
+
+add db folser to app
+
+`import {PrismaClient} from "@prisma/client"
+export const db = new PrismaClient();
+
+db.snippet.create({
+    data:{
+        title:'title',
+        code:'const abc=()=>{}'
+    }
+})`
