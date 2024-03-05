@@ -33,3 +33,12 @@ db.snippet.create({
         code:'const abc=()=>{}'
     }
 })`
+
+**about serve component**
+
+u can not use hooks in it
+can not assign event handler
+
+**about client component  “use Client”** 
+
+u can not import and show server component
