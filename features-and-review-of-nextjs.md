@@ -20,6 +20,7 @@ id Int @id @default(autoincrement())
 title String
 code String
 }
+
 npx prisma migrate dev for connection to db
 
 add db folser to app
@@ -42,3 +43,8 @@ can not assign event handler
 **about client component  “use Client”** 
 
 u can not import and show server component
+
+we can have server action component inside client component by using **bind**  and form action
+
+ const deleteSnippetAction=actions.deleteSnippet.bind(null,snippet.id)
+
