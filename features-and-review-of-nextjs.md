@@ -49,7 +49,16 @@ we can have server action component inside client component by using **bind**  a
  const deleteSnippetAction=actions.deleteSnippet.bind(null,snippet.id)
 
 **validation with server action**
-useFormState hook fro react-dom
+useFormState hook from react-dom
+
 we should send message object with useFormState +formData
 
+`const [formState, action] = useFormState(actions.createSnippet, {message: ""})`
+
+**error handlening**
+try catch (err:unknown){
+if (err instance of Error){
+return {
+err.message}
+else return {message:"sthwring"}
 
