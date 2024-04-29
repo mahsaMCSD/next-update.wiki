@@ -62,3 +62,15 @@ return {
 err.message}
 else return {message:"sthwring"}
 
+**what make dynamic route**
+
+dynamic function or refrencing variable
+
+* force-dynamic config in component 
+* fetch with revalidate 0
+* dynamic route 
+
+**control catching**
+* time base catching with setting revalidate --> really good for some site like comment based ones and there is no need to update page instantly and can we set update catch after 10 to 30 sec
+* on-demand --> revalidatePath('/snippet') with route change cache will be dumped and rerender page as scratch
+* disable catching --> revalidate=0 or force-dynamic--->when we dont know when data changes or we expect data will change in each req - user expect see uptodate data
