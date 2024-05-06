@@ -11,3 +11,5 @@ tailwind.config-->  "./node_modules/@nextui-org/theme/dist/**/*.{js,ts,jsx,tsx}"
 check !GITHUB_CLIENT_ID || !GITHUB_CLIENT_SECRET
 
 setup nextauth
+
+for calling callBack func like session we need to have async function and await auth() for example to access session
