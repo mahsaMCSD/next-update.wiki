@@ -13,3 +13,9 @@ check !GITHUB_CLIENT_ID || !GITHUB_CLIENT_SECRET
 setup nextauth
 
 for calling callBack func like session we need to have async function and await auth() for example to access session
+
+**session provider**
+
+in provider import sessionProvider from next-auth/react which is react context system and wrapp it around NextUIProvider
+
+then u can use useSession hook in component
