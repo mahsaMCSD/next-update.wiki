@@ -19,3 +19,7 @@ for calling callBack func like session we need to have async function and await 
 in provider import sessionProvider from next-auth/react which is react context system and wrapp it around NextUIProvider
 
 then u can use useSession hook in component
+
+**path helper**
+
+initialize routes---> homePage() topicShowPage(slug:string) return '/content/topics/${slug}' postShowPath(slug:string,postId:string) return '/content/topics/${slug}/posts/${}'
