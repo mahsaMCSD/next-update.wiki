@@ -22,4 +22,6 @@ then u can use useSession hook in component
 
 **path helper**
 
+its better to create path helper function
+
 initialize routes---> home() topicShowPage(slug:string) return '/content/topics/${slug}' postShow(slug:string,postId:string) return '/content/topics/${slug}/posts/${}'
