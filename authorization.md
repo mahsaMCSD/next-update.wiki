@@ -29,3 +29,33 @@ initialize routes---> home() topicShowPage(slug:string) return '/content/topics/
 3. identify where data changes
 4. make empty server actions
 5. add in comments on what paths u will need to revalidate for each server action
+
+validation with zod
+`const createTopicSchema = z.object({
+  name: z
+    .string()
+    .min(3)
+    .regex(/[a-z-]/, {
+      message: 'Must be lowercase letters or dashes without spaces',
+    }),
+  description: z.string().min(10),
+});`
+
+`const result = createTopicSchema.safeParse({
+    name: formData.get('name'),
+    description: formData.get('description'),
+  });`
+
+safeParse==> "safe" parsing (doesn't throw error if validation fails)
+`interface CreateTopicFormState {
+    errors: {
+        name?: string[];
+        description?: string[];
+    }
+}`
+
+`if (!result.success) {`
+        `return {`
+           `errors:result.error.flatten().fieldErrors`
+        `}`
+    `}`
