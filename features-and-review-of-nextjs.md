@@ -102,3 +102,7 @@ zod can get object-->
   `}`
   `return 10;`
 `}`
+
+**loading spinner**
+
+hooks: useFormStatus which can be `const {pending}=useFormStatus`
