@@ -106,3 +106,12 @@ zod can get object-->
 **loading spinner**
 
 hooks: useFormStatus which can be `const {pending}=useFormStatus`
+
+**add 3 parameter to component**
+
+ const [formState, action] = useFormState(
+        actions.createPost.bind(null, slug),
+        {
+            errors: {},
+        }
+    );
