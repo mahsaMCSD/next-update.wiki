@@ -1,0 +1,9 @@
+**vitest:** provide mocking very well - faster and lightweight
+**postCss** is ideal for:
+
+Adding browser-specific prefixes automatically.--> it can support all and old browsers automatically + we can know errors better
+Using future CSS features in today’s browsers.
+Optimizing and minifying CSS for production.
+Creating custom transformations of CSS through a flexible plugin system.
+tools that transfer css to js 
+
