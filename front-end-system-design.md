@@ -11,3 +11,8 @@ if we want use css in js postcss is not good chioce.
 **zustand or redux-toolkit:**
 
 In many cases, a hybrid approach might be worth considering, where you use Redux Toolkit for core functionalities and Zustand for less critical, localized state management.
+
+**The @vitejs/plugin-react-swc** 
+is a Vite plugin that provides support for React using the SWC (Speedy Web Compiler), which is a fast alternative to Babel for transforming JavaScript/TypeScript code. The goal of this plugin is to accelerate the development and build process of React applications by using SWC, which is known for its high performance in transforming and compiling modern JavaScript and JSX.
+
+my choice is [React-PWA](https://github.com/suren-atoyan/react-pwa) which also provide @‌emotion/react
