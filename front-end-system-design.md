@@ -6,4 +6,8 @@ Using future CSS features in today’s browsers.
 Optimizing and minifying CSS for production.
 Creating custom transformations of CSS through a flexible plugin system.
 tools that transfer css to js 
-if we want use css in js postcss is not good chioce
+if we want use css in js postcss is not good chioce.
+
+**zustand or redux-toolkit:**
+
+In many cases, a hybrid approach might be worth considering, where you use Redux Toolkit for core functionalities and Zustand for less critical, localized state management.
