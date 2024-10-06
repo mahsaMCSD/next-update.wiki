@@ -16,3 +16,5 @@ In many cases, a hybrid approach might be worth considering, where you use Redux
 is a Vite plugin that provides support for React using the SWC (Speedy Web Compiler), which is a fast alternative to Babel for transforming JavaScript/TypeScript code. The goal of this plugin is to accelerate the development and build process of React applications by using SWC, which is known for its high performance in transforming and compiling modern JavaScript and JSX.
 
 my choice is [React-PWA](https://github.com/suren-atoyan/react-pwa) which also provide @‌emotion/react
+
+Emotion allows you to compose styles by combining CSS declarations in different ways, giving you a lot of flexibility to create reusable, modular styles that can be shared across components.
