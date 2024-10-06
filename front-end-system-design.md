@@ -18,3 +18,5 @@ is a Vite plugin that provides support for React using the SWC (Speedy Web Compi
 my choice is [React-PWA](https://github.com/suren-atoyan/react-pwa) which also provide @‌emotion/react
 
 Emotion allows you to compose styles by combining CSS declarations in different ways, giving you a lot of flexibility to create reusable, modular styles that can be shared across components.
+
+@emotion/react automatically adds vendor prefixes to your CSS, ensuring that your styles are cross-browser compatible without needing to manually handle prefixes like -webkit, -moz, etc.
